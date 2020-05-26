@@ -14,6 +14,7 @@
   * Download Google built images (Optional)
   * Upgrade TV devices
   * Launch test bench apps and get results 
+  * Output results to CSV files
 * Useful Data
   * Common ADB Commands: [Introduction](https://developer.android.com/studio/command-line/adb)
 
