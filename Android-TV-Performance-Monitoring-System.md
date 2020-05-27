@@ -1,5 +1,6 @@
 # Components
 * Test Cases Design
+* TV Auto-upgrading
 * Auto-run & Obtain Results
 * Dashboard
 
@@ -8,11 +9,16 @@
 * Geekbench
 * GFXBench
 
+# TV Auto-upgrading
+* Feature Requirements
+  * Download Google built images
+  * Upgrade TV devices via fastboot commands
+* Useful Data
+  * Common Fastboot Commands: [Introduction](https://source.android.com/setup/build/running)
+
 # Auto-run & Obtain Results
 * Automation developed with Python
 * Feature Requirements
-  * Download Google built images (Optional)
-  * Upgrade TV devices
   * Launch test bench apps and get results 
   * Output results to CSV files
 * Useful Data
